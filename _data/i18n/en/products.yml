@@ -46,5 +46,5 @@ edus2-list: " <li>The newest set for education</li>
 bike-list: " <li>The bicycle set for on the go</li>
                             <li>Environmental data from your bike</li>
                             <li>AI-functions</li>
-                            <li>SenseBox:bike app</li>"                           
+                            <li>senseBox:logger app</li>"                           
 button: "More Information"

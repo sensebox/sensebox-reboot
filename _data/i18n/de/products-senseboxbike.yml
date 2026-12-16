@@ -15,7 +15,7 @@ features:
   proven-title: "🌎 Bewährt"
   proven-text: "Von Schulen bis zu Citizen-Science-Projekten – die senseBox:bike hat sich in Workshops und Projekten weltweit bewährt."
 app:
-  title: "senseBox:bike App"
+  title: "senseBox:logger App"
   connect-title: "Verbinden"
   connect-text: "Verbinde dich mit deiner senseBox:bike und sieh deine Umgebungsdaten in Echtzeit."
   data-visualization-title: "Datenvisualisierung"
@@ -95,7 +95,7 @@ documents:
       description: |
         <i class="fab fa-github footer-icon px-1"></i> Firmware: [senseBox:bike Arduino](https://github.com/sensebox/senseBox-bike-Arduino)
 
-        <i class="fab fa-github footer-icon px-1"></i> App: [senseBox:bike Flutter](https://github.com/reedu-reengineering-education/sensebox-bike-flutter)
+        <i class="fab fa-github footer-icon px-1"></i> App: [senseBox:logger Flutter](https://github.com/reedu-reengineering-education/sensebox-bike-flutter)
     - title: "📚 Handbuch"
       description: |
         <i class="fas fa-file footer-icon px-1"></i> Anleitung: [Aufbau](/docs/Aufbauanleitung_senseBoxbike.pdf)

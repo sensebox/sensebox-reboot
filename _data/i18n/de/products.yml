@@ -42,5 +42,5 @@ edus2-list: " <li>Das neuste Set für den Schuleinsatz</li>
 bike-list: " <li>Das Fahrrad-Set für unterwegs</li>
                             <li>Umweltdaten direkt vom Rad</li>
                             <li>KI-Funktionen</li>
-                            <li>senseBox:bike App</li>"                               
+                            <li>senseBox:logger App</li>"                               
 button: "Mehr Informationen"

@@ -1,4 +1,9 @@
 - author: Gina
+  date : 2026-12-23
+  headline: 'Update to senseBox-Blockly: Redesign, improvements to the code editor, new Flash tool & Classroom mode'
+  text: 'This update makes programming with senseBox Blockly even easier and more intuitive: as well as a modern redesign, you can look forward to direct uploads to the senseBox, an improved code editor with a live preview of the Arduino code, and handy features such as multi-tabs and a block search function. Another new feature is Classroom Mode, which enables collaborative learning, saving and sharing of projects - it’s really straightforward and requires no registration! Why not have a look: <a href="https://blockly.sensebox.de/" class="green-link">senseBox-Blockly</a> an!'
+  active: true
+- author: Gina
   date: 2026-10-05
   headline: 'Shop news: We’re upgrading our hardware!'
   text: 'Our hardware is evolving: we are gradually transitioning to the MCU S2 as our new central board and the senseBox MCU Eye as our AI prototyping board. This means that, going forward, we will be using a common, more modern hardware platform (ESP32) for our senseBox kits. Further information on our <a href="https://sensebox.de/2026/09/30/shopnews" class="green-link">blog</a>!'
@@ -17,7 +22,7 @@
   date: 2025-06-25
   headline: Transfer your program “Over-The-Air”
   text: Transfer your self-created Blockly programs wirelessly via WiFi to your senseBox MCU S2 – it’s easy with the senseBox Connect app on your tablet. Simply install the app, enable Over-The-Air (OTA) mode, enter your WiFi ID – and you’re ready to transfer your program code wirelessly. Go to the <a href="https://sensebox.de/de/app" class="green-link"> senseBox Connect App  </a>
-  active: true
+  active: false
 
 
 - author: Eric
